@@ -1,0 +1,159 @@
+[
+    {
+        "filename": "resume_01.pdf",
+        "data": {
+            "job_title": "Python Developer",
+            "summary": "Entry-level Python Developer with knowledge of Python programming, data analysis and automation.",
+            "skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Git",
+                "Flask"
+            ],
+            "projects": [
+                "Developed a Resume Analyzer application.",
+                "Created a Data Analysis Dashboard using Python."
+            ],
+            "education": "Bachelor of Engineering in Electronics"
+        }
+    },
+    {
+        "filename": "resume_02.pdf",
+        "data": {
+            "job_title": "Data Analyst",
+            "summary": "Data Analyst with knowledge of data processing, reporting and business intelligence.",
+            "skills": [
+                "Python",
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "projects": [
+                "Sales Performance Analysis.",
+                "Customer Data Visualization Dashboard."
+            ],
+            "education": "Bachelor of Computer Science"
+        }
+    },
+    {
+        "filename": "resume_03.pdf",
+        "data": {
+            "job_title": "Machine Learning Engineer",
+            "summary": "Aspiring Machine Learning Engineer interested in predictive modelling and deep learning.",
+            "skills": [
+                "Python",
+                "Scikit-learn",
+                "TensorFlow",
+                "PyTorch",
+                "Pandas",
+                "NumPy"
+            ],
+            "projects": [
+                "Customer Churn Prediction.",
+                "Image Classification using CNN."
+            ],
+            "education": "Bachelor of Engineering"
+        }
+    },
+    {
+        "filename": "resume_04.pdf",
+        "data": {
+            "job_title": "Business Analyst",
+            "summary": "Business Analyst with knowledge of business reporting, data interpretation and analytics.",
+            "skills": [
+                "SQL",
+                "Excel",
+                "Python",
+                "Power BI",
+                "Statistics"
+            ],
+            "projects": [
+                "Business Performance Dashboard.",
+                "Revenue and Sales Analysis."
+            ],
+            "education": "Bachelor of Business Administration"
+        }
+    },
+    {
+        "filename": "resume_05.txt",
+        "data": {
+            "job_title": "Data Scientist",
+            "summary": "Entry-level Data Scientist with knowledge of Python, statistics, machine learning and data visualization.",
+            "skills": [
+                "Python",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "SQL",
+                "Matplotlib",
+                "Power BI"
+            ],
+            "projects": [
+                "Customer Churn Prediction using Machine Learning.",
+                "Sales Forecasting using Regression Models."
+            ],
+            "education": "Bachelor of Computer Applications"
+        }
+    },
+    {
+        "filename": "resume_06.txt",
+        "data": {
+            "job_title": "AI Engineer",
+            "summary": "Aspiring AI Engineer interested in Generative AI, Natural Language Processing and Deep Learning.",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "PyTorch",
+                "LangChain",
+                "LLMs",
+                "Prompt Engineering"
+            ],
+            "projects": [
+                "Built a basic RAG-based chatbot.",
+                "Developed a text classification application."
+            ],
+            "education": "Bachelor of Engineering"
+        }
+    },
+    {
+        "filename": "resume_07.txt",
+        "data": {
+            "job_title": "Finance Analyst",
+            "summary": "Finance professional with knowledge of financial reporting, data analysis and business intelligence.",
+            "skills": [
+                "Excel",
+                "SQL",
+                "Python",
+                "Power BI",
+                "Financial Analysis"
+            ],
+            "projects": [
+                "Financial Performance Dashboard.",
+                "Monthly Revenue Analysis."
+            ],
+            "education": "Bachelor of Commerce"
+        }
+    },
+    {
+        "filename": "resume_08.txt",
+        "data": {
+            "job_title": "Healthcare Analyst",
+            "summary": "Healthcare analyst with knowledge of healthcare operations and revenue cycle management.",
+            "skills": [
+                "Excel",
+                "SQL",
+                "Python",
+                "Data Analysis",
+                "Reporting"
+            ],
+            "projects": [
+                "Healthcare Claims Analysis.",
+                "Patient Revenue Dashboard."
+            ],
+            "education": "Bachelor of Science"
+        }
+    }
+]

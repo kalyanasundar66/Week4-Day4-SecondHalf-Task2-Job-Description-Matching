@@ -1,0 +1,46 @@
+[
+  {
+    "job_id": "python_developer",
+    "title": "Python Developer",
+    "description": "Develop and maintain Python applications and REST APIs. Write clean, reusable and tested code. Work with SQL databases, Git, debugging and data processing. Collaborate with developers and product teams.",
+    "required_skills": [
+      "Python",
+      "OOP",
+      "SQL",
+      "Git",
+      "REST API",
+      "Debugging",
+      "Testing"
+    ],
+    "preferred_skills": [
+      "FastAPI",
+      "Flask",
+      "Django",
+      "Pandas",
+      "Docker",
+      "Linux"
+    ]
+  },
+  {
+    "job_id": "data_analyst",
+    "title": "Data Analyst",
+    "description": "Collect, clean, analyze and interpret structured datasets. Build reports and dashboards, identify trends and communicate findings to stakeholders. Use SQL, Excel, Python, statistics and visualization tools.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Data Cleaning",
+      "Statistics",
+      "Data Visualization",
+      "Communication"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau",
+      "Pandas",
+      "NumPy",
+      "Jupyter",
+      "ETL"
+    ]
+  }
+]

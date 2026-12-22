@@ -1,0 +1,14 @@
+# Environment
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Output files
+outputs/*
+!outputs/.gitkeep
+
+# IDE
+.vscode/
