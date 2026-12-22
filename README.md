@@ -194,17 +194,17 @@ consistency_delta = abs(run_1_score - run_2_score)
 
 **Observation:** resume_04.pdf achieved the highest Data Analyst matching score of 75.0. The resume demonstrates SQL, Excel, Python and Statistics skills, along with Power BI.
 
+**Ties:** candidates with equal scores are listed in input file order, so their relative rank does not indicate a better match.
+
 ## 9. Bonus Challenge – Deterministic Keyword Matching
 
 A deterministic keyword matching system was implemented to calculate required-skill coverage independently of the LLM.
 
 ### Formula
 
-[
-	ext{Score} =
-rac{	ext{Number of Matched Required Skills}}
-{	ext{Total Required Skills}}	imes100
-]
+$$
+\text{Score} = \frac{\text{Number of Matched Required Skills}}{\text{Total Required Skills}} \times 100
+$$
 
 ### Example
 
@@ -224,9 +224,9 @@ resume_skills = ["Python", "SQL", "Git", "Pandas"]
 
 Three out of five required skills match.
 
-[
-rac{3}{5}	imes100=60
-]
+$$
+\frac{3}{5} \times 100 = 60
+$$
 
 Therefore, the deterministic keyword matching score is 60/100.
 
@@ -243,6 +243,12 @@ Therefore, the deterministic keyword matching score is 60/100.
 | API dependency | Yes | No |
 
 **Key observation:** LLM and keyword scores can differ because the LLM considers contextual information and project descriptions, while the deterministic method checks exact normalized skill names in the extracted skills list. Neither score should independently determine hiring decisions.
+
+### Observed Differences
+
+- The LLM average was higher than the keyword score in all 16 pairs.
+- Both methods ranked the same candidate first for each job (resume_01 for Python Developer, resume_04 for Data Analyst).
+- The largest gap was resume_05 for Data Analyst (LLM 62.5, keyword 29). The LLM credited Statistics and Data Visualization, which appear in the summary but not in the skills list.
 
 ## 10. API Execution and Token Usage
 
@@ -315,8 +321,8 @@ Stores every API attempt, including:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
-cd Job-Description-Matching
+git clone https://github.com/kalyanasundar66/Week4-Day4-SecondHalf-Task2-Job-Description-Matching.git
+cd Week4-Day4-SecondHalf-Task2-Job-Description-Matching
 ```
 
 ### Step 2: Create Virtual Environment
